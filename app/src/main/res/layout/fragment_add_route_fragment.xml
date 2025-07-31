@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Title -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/topLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <ImageButton
+                    android:id="@+id/closeButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="10sp"
+                    android:src="@drawable/ic_back"
+                    android:background="?android:attr/selectableItemBackground"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Add a new Route"
+                    android:fontFamily="@font/montserrat_bold"
+                    android:textColor="@color/menu_background"
+                    android:textSize="28sp"
+                    android:gravity="center"
+                    android:textStyle="bold"
+                    android:paddingStart="8dp"/>
+            </LinearLayout>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Manage your transportation efficiently by adding all necessary details here."
+                android:fontFamily="@font/montserrat_medium"
+                android:textColor="@color/menu_background"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:padding="8dp"/>
+        </LinearLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Note: Please use your official credentials provided by the university."
+            android:textColor="@android:color/holo_red_dark"
+            android:padding="8sp"
+            android:paddingBottom="8dp"/>
+        <!-- Inputs -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/menu_background"
+            android:fontFamily="@font/open_sans"
+            android:textSize="16dp"
+            android:layout_marginBottom="3sp"
+            android:text="Route Number:"/>
+        <EditText
+            android:id="@+id/routeNumberInput"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter unique Route Number (e.g., D1)"
+            android:paddingStart="10dp"
+            android:background="@drawable/edit_text" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/menu_background"
+            android:fontFamily="@font/open_sans"
+            android:textSize="16dp"
+            android:layout_marginBottom="3sp"
+            android:text="Route Name:"/>
+        <EditText
+            android:id="@+id/routeNameInput"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Add your route name (e.g., Uni to 6th road)"
+            android:paddingStart="10dp"
+            android:background="@drawable/edit_text" />
+
+        <!-- Stop section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Stop :"
+            android:textSize="16sp"
+            android:textColor="@color/menu_background"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/stopNameInput"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="2"
+                android:hint="Add a stop name"
+                android:paddingStart="10dp"
+                android:background="@drawable/edit_text" />
+
+            <TimePicker
+                android:id="@+id/timePicker"
+                android:layout_width="118dp"
+                android:layout_height="65dp"
+                android:layout_gravity="center_vertical"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/edit_text"
+                android:timePickerMode="spinner" />
+        </LinearLayout>
+
+        <!-- Add stop button -->
+        <Button
+            android:id="@+id/addStopButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add"
+            android:layout_gravity="end"
+            android:layout_marginTop="10dp"
+            android:textColor="@android:color/white" />
+
+        <!-- RecyclerView for stop list -->
+
+        <!-- Save and Cancel Buttons -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/stopRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="20dp"
+            android:weightSum="2"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/cancelButton"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:text="Cancel"
+                android:textColor="@color/white"
+                android:background="@drawable/btn_cancel_style"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/saveRouteButton"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:text="Save"
+                android:textColor="@android:color/white"
+                android:background="@drawable/btn_save_style"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

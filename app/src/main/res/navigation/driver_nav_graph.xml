@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/driver_nav_graph"
+    app:startDestination="@id/myProfile">
+
+    <fragment
+        android:id="@+id/myProfile"
+        android:name="com.example.myapplication.MyProfile"
+        android:label="fragment_my_profile"
+        tools:layout="@layout/fragment_nav_home_driver" />
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.myapplication.SettingsFragment"
+        android:label="SettingsFragment" />
+    <fragment
+        android:id="@+id/nottification"
+        android:name="com.example.myapplication.Nottification"
+        android:label="fragment_nottification"
+        tools:layout="@layout/fragment_nottification" />
+    <fragment
+        android:id="@+id/logout2"
+        android:name="com.example.myapplication.logout"
+        android:label="fragment_logout"
+        tools:layout="@layout/fragment_logout" />
+</navigation>

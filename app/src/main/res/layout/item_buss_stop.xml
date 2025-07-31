@@ -1,0 +1,51 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@color/menu_background"
+    android:paddingVertical="8dp">
+
+    <!-- Left Line + Dot -->
+    <LinearLayout
+        android:layout_width="40dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Dot -->
+        <View
+            android:id="@+id/dotView"
+            android:layout_width="12dp"
+            android:layout_height="12dp"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/dot_background" />
+
+        <!-- Vertical Line -->
+        <View
+            android:id="@+id/verticalLine"
+            android:layout_width="2dp"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@color/white"/>
+    </LinearLayout>
+
+    <!-- Stop Name -->
+    <TextView
+        android:id="@+id/tvStopName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Rawat Chowk"
+        android:textSize="16sp"
+        android:textColor="@color/black"/>
+
+    <!-- Time -->
+    <TextView
+        android:id="@+id/tvStopTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="7:00 AM"
+        android:textSize="14sp"
+        android:textColor="@color/black"/>
+</LinearLayout>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:backgroundTint="@color/nav_icon_color"
+    android:padding="24dp">
+
+    <!-- Bus Image -->
+    <ImageView
+        android:id="@+id/busImage"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/buss_frgmnt"
+        android:contentDescription="Bus Image" />
+
+    <!-- Heading Text -->
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Oops! You haven’t sent any requests to the Transport Office yet"
+        android:textAlignment="center"
+        android:textColor="@color/menu_background"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/montserrat_bold"
+        android:layout_marginTop="16dp" />
+
+
+    <!-- Add Route Button -->
+    <Button
+        android:id="@+id/addRouteBtn"
+        android:layout_width="257dp"
+        android:layout_height="52dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/rounded_button"
+        android:drawableStart="@drawable/buss_plus"
+        android:drawablePadding="8dp"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:text="Send Request Now"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

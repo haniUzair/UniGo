@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Top Layout with ImageButton and TextView -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/topLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="5dp">
+
+            <ImageButton
+                android:id="@+id/closeButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="10sp"
+                android:src="@drawable/ic_back"
+                android:background="?android:attr/selectableItemBackground"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Send Request"
+                android:fontFamily="@font/montserrat_bold"
+                android:textColor="@color/menu_background"
+                android:textSize="28sp"
+                android:gravity="center"
+                android:textStyle="bold"
+                android:paddingStart="8dp"/>
+        </LinearLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Streamline your transportation needs by submitting your request details here."
+            android:fontFamily="@font/montserrat_medium"
+            android:textColor="@color/menu_background"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:padding="8dp"/>
+    </LinearLayout>
+    <!-- TextView when LinearLayout is closed -->
+
+
+    <!-- Note in Red Color -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Note: Please use your official credentials provided by the university."
+        android:textColor="@android:color/holo_red_dark"
+        android:padding="8sp"
+        android:paddingBottom="8dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8sp"
+
+        android:orientation="vertical">
+
+        <!-- Name -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/menu_background"
+            android:fontFamily="@font/open_sans"
+            android:textSize="16dp"
+            android:layout_marginBottom="3sp"
+            android:text="Name"/>
+        <EditText
+            android:id="@+id/nameInputAD"
+            android:layout_width="match_parent"
+            android:layout_height="35sp"
+            android:background="@drawable/edit_text"
+            android:textColor="@color/menu_background"
+            android:paddingStart="10sp"
+            android:hint="Enter Name"/>
+        <!-- Email -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/menu_background"
+            android:fontFamily="@font/open_sans"
+            android:textSize="16dp"
+            android:layout_marginBottom="3sp"
+            android:text="University ID :"/>
+        <EditText
+            android:id="@+id/emailInputAD"
+            android:layout_width="match_parent"
+            android:layout_height="35sp"
+            android:background="@drawable/edit_text"
+            android:paddingStart="10sp"
+            android:textColor="@color/menu_background"
+            android:hint="Enter your University ID :"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/menu_background"
+            android:fontFamily="@font/open_sans"
+            android:textSize="16dp"
+            android:layout_marginBottom="3sp"
+            android:text="Designation :"/>
+        <EditText
+            android:id="@+id/assignedIdInputAD"
+            android:layout_width="match_parent"
+            android:layout_height="35sp"
+            android:background="@drawable/edit_text"
+            android:paddingStart="10sp"
+            android:textColor="@color/menu_background"
+            android:hint="Enter Designation :"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/menu_background"
+            android:fontFamily="@font/open_sans"
+            android:textSize="16dp"
+            android:layout_marginBottom="3sp"
+            android:text="Date when needed:"/>
+        <EditText
+            android:id="@+id/CNICInputAD"
+            android:layout_width="match_parent"
+            android:layout_height="35sp"
+            android:background="@drawable/edit_text"
+            android:paddingStart="10sp"
+            android:hint="dd/mm/yy"/>
+
+        <!-- Phone Number -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/menu_background"
+            android:fontFamily="@font/open_sans"
+            android:textSize="16dp"
+            android:layout_marginBottom="3sp"
+            android:text="Estimated Persons:"/>
+        <EditText
+            android:id="@+id/epemp"
+            android:layout_width="match_parent"
+            android:layout_height="35sp"
+            android:background="@drawable/edit_text"
+            android:paddingStart="10sp"
+            android:hint="e.g 30,40"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/menu_background"
+            android:fontFamily="@font/open_sans"
+            android:textSize="16dp"
+            android:layout_marginBottom="3sp"
+            android:text="Estimated Time:"/>
+
+        <EditText
+            android:id="@+id/etemp"
+            android:layout_width="match_parent"
+            android:layout_height="35sp"
+            android:background="@drawable/edit_text"
+            android:paddingStart="10sp"
+            android:hint="Enter time"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/menu_background"
+            android:fontFamily="@font/open_sans"
+            android:textSize="16dp"
+            android:layout_marginBottom="3sp"
+            android:text="Application:"/>
+
+        <EditText
+            android:id="@+id/appemp"
+            android:layout_width="401dp"
+            android:layout_height="171dp"
+            android:background="@drawable/edit_text"
+            android:hint="Your Application"
+            android:paddingStart="10sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="30dp"
+        android:weightSum="2">
+
+        <Button
+            android:id="@+id/cancelButton"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="10dp"
+            android:text="Cancel"
+            android:textColor="@color/white"
+            android:background="@drawable/btn_cancel_style"
+            android:textSize="16sp"/>
+
+        <Button
+            android:id="@+id/saveButton"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:text="Save"
+            android:textColor="@android:color/white"
+            android:background="@drawable/btn_save_style"
+            android:textSize="16sp"/>
+    </LinearLayout>
+
+
+</LinearLayout>
