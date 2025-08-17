@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Top Layout with ImageButton and TextView -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/topLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/closeButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_back"
+                android:background="?android:attr/selectableItemBackground"/>
+
+            <TextView
+                android:id="@+id/titleText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Create Your\n Student Account"
+                android:fontFamily="@font/montserrat_bold"
+                android:textColor="@color/menu_background"
+                android:textSize="28sp"
+                android:gravity="center"
+                android:textStyle="bold"
+                android:paddingStart="8dp"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/subtitleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Register to manage your university commutes and stay connected."
+            android:fontFamily="@font/montserrat_medium"
+            android:textColor="@color/menu_background"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:padding="8dp"/>
+    </LinearLayout>
+
+    <!-- Note in Red Color -->
+    <TextView
+        android:id="@+id/noteText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Note: Please use your official university details for registration (e.g., name@arid.edu.pk, university roll number)"
+        android:textColor="@android:color/holo_red_dark"
+        android:padding="8sp"
+        android:paddingBottom="8dp"/>
+
+    <!-- ScrollView for Form -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8sp"
+            android:orientation="vertical">
+
+            <!-- Name -->
+            <TextView
+                android:id="@+id/nameLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/menu_background"
+                android:fontFamily="@font/open_sans"
+                android:textSize="16dp"
+                android:layout_marginBottom="3sp"
+                android:text="Name:"/>
+            <EditText
+                android:id="@+id/nameInput"
+                android:layout_width="match_parent"
+                android:layout_height="35sp"
+                android:background="@drawable/edit_text"
+                android:textColor="@color/menu_background"
+                android:paddingStart="10sp"
+                android:hint="John Doe"/>
+
+            <!-- Email -->
+            <TextView
+                android:id="@+id/emailLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/menu_background"
+                android:fontFamily="@font/open_sans"
+                android:textSize="16dp"
+                android:layout_marginBottom="3sp"
+                android:text="Email:"/>
+            <EditText
+                android:id="@+id/emailInput"
+                android:layout_width="match_parent"
+                android:layout_height="35sp"
+                android:background="@drawable/edit_text"
+                android:paddingStart="10sp"
+                android:textColor="@color/menu_background"
+                android:hint="abc@gmail.com"
+                android:inputType="textEmailAddress"/>
+
+            <!-- Arid Number -->
+            <TextView
+                android:id="@+id/aridNumberLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/menu_background"
+                android:fontFamily="@font/open_sans"
+                android:textSize="16dp"
+                android:layout_marginBottom="3sp"
+                android:text="Arid Number:"/>
+            <EditText
+                android:id="@+id/aridNumberInput"
+                android:layout_width="match_parent"
+                android:layout_height="35sp"
+                android:background="@drawable/edit_text"
+                android:paddingStart="10sp"
+                android:textColor="@color/menu_background"
+                android:hint="21-Arid-1234"/>
+
+            <!-- Gender Dropdown -->
+            <TextView
+                android:id="@+id/genderLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/menu_background"
+                android:fontFamily="@font/open_sans"
+                android:textSize="16dp"
+                android:layout_marginBottom="3sp"
+                android:text="Gender:"/>
+            <Spinner
+                android:id="@+id/genderDropdown"
+                android:layout_width="match_parent"
+                android:layout_height="35sp"
+                android:background="@drawable/edit_text"
+                android:hint="Select an option"
+                android:paddingStart="10sp"
+                android:inputType="none"/>
+
+            <!-- CNIC -->
+            <TextView
+                android:id="@+id/cnicLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/menu_background"
+                android:fontFamily="@font/open_sans"
+                android:textSize="16dp"
+                android:layout_marginBottom="3sp"
+                android:text="CNIC:"/>
+            <EditText
+                android:id="@+id/cnicInput"
+                android:layout_width="match_parent"
+                android:layout_height="35sp"
+                android:background="@drawable/edit_text"
+                android:paddingStart="10sp"
+                android:hint="00000-0000000-0"/>
+
+            <!-- Phone Number -->
+            <TextView
+                android:id="@+id/phoneLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/menu_background"
+                android:fontFamily="@font/open_sans"
+                android:textSize="16dp"
+                android:layout_marginBottom="3sp"
+                android:text="Phone Number:"/>
+            <EditText
+                android:id="@+id/phoneInput"
+                android:layout_width="match_parent"
+                android:layout_height="35sp"
+                android:background="@drawable/edit_text"
+                android:paddingStart="10sp"
+                android:inputType="phone"
+                android:hint="0300-0000000"/>
+
+            <!-- Guardian Phone Number -->
+            <TextView
+                android:id="@+id/guardianPhoneLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/menu_background"
+                android:fontFamily="@font/open_sans"
+                android:textSize="16dp"
+                android:layout_marginBottom="3sp"
+                android:text="Guardian Number:"/>
+            <EditText
+                android:id="@+id/guardianPhoneInput"
+                android:layout_width="match_parent"
+                android:layout_height="35sp"
+                android:background="@drawable/edit_text"
+                android:hint="0300-0000000"
+                android:paddingStart="10sp"
+                android:inputType="phone"/>
+
+            <!-- Bus Route -->
+            <TextView
+                android:id="@+id/busRouteLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/menu_background"
+                android:fontFamily="@font/open_sans"
+                android:textSize="16dp"
+                android:layout_marginBottom="3sp"
+                android:text="Bus Route:"/>
+            <Spinner
+                android:id="@+id/busRouteInput"
+                android:layout_width="match_parent"
+                android:layout_height="35sp"
+                android:background="@drawable/edit_text"
+                android:hint="Select Route"
+                android:paddingStart="10sp"
+                android:inputType="none"/>
+
+            <!-- Degree -->
+            <TextView
+                android:id="@+id/degreeLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/menu_background"
+                android:fontFamily="@font/open_sans"
+                android:textSize="16dp"
+                android:layout_marginBottom="3sp"
+                android:text="Degree:"/>
+            <Spinner
+                android:id="@+id/degreeInput"
+                android:layout_width="match_parent"
+                android:layout_height="35sp"
+                android:background="@drawable/edit_text"
+                android:hint="Select Degree"
+                android:paddingStart="10sp"
+                android:inputType="none"/>
+
+            <!-- Department -->
+            <TextView
+                android:id="@+id/departmentLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/menu_background"
+                android:fontFamily="@font/open_sans"
+                android:textSize="16dp"
+                android:layout_marginBottom="3sp"
+                android:text="Department:"/>
+            <Spinner
+                android:id="@+id/departmentInput"
+                android:layout_width="match_parent"
+                android:layout_height="35sp"
+                android:background="@drawable/edit_text"
+                android:hint="Select Department"
+                android:paddingStart="10sp"
+                android:inputType="none"/>
+
+            <!-- Current Semester -->
+            <TextView
+                android:id="@+id/currentSemesterLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/menu_background"
+                android:fontFamily="@font/open_sans"
+                android:textSize="16dp"
+                android:layout_marginBottom="3sp"
+                android:text="Current Semester:"/>
+            <Spinner
+                android:id="@+id/currentSemesterInput"
+                android:layout_width="match_parent"
+                android:layout_height="35sp"
+                android:background="@drawable/edit_text"
+                android:hint="Select Semester"
+                android:paddingStart="10sp"
+                android:inputType="none"/>
+            <!-- Address -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/menu_background"
+                android:fontFamily="@font/open_sans"
+                android:textSize="16dp"
+                android:layout_marginBottom="3sp"
+                android:text="Adress:"/>
+
+            <EditText
+                android:id="@+id/adressinput"
+                android:layout_width="match_parent"
+                android:layout_height="35sp"
+                android:hint="Enter Address"
+                android:background="@drawable/edit_text"
+                android:paddingStart="10sp"
+                android:inputType="none"/>
+
+            <!-- Password -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/menu_background"
+                android:fontFamily="@font/open_sans"
+                android:textSize="16dp"
+                android:layout_marginBottom="3sp"
+                android:text="Password:"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="35sp"
+                android:hint="Enter Password"
+                android:background="@drawable/edit_text"
+                android:paddingStart="10sp"
+                android:id="@+id/pswd"
+                android:inputType="textPassword"/>
+
+            <!-- Confirm Password -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/menu_background"
+                android:fontFamily="@font/open_sans"
+                android:textSize="16dp"
+                android:layout_marginBottom="3sp"
+                android:text="Confirm Password:"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="35sp"
+                android:hint="Confirm Password"
+                android:background="@drawable/edit_text"
+                android:paddingStart="10sp"
+                android:id="@+id/cpswd"
+                android:inputType="textPassword"/>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Submit Button -->
+
+
+        <Button
+            android:id="@+id/nextButton"
+            android:layout_width="150dp"
+            android:layout_height="50dp"
+            android:text="Register"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/menu_background"
+            android:textSize="18sp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="30dp"/>
+    <TextView
+        android:id="@+id/loginTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Already have an account? Login"
+        android:textColor="@color/menu_background"
+        android:textSize="16sp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="16dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:textStyle="bold"/>
+</LinearLayout>

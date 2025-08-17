@@ -1,0 +1,113 @@
+<resources>
+    <string name="app_name">UniGo</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+    <string name="student_role_title">Student</string>
+    <string name="student_role_description">Track your bus routes and stay updated on journeys.</string>
+
+    <string name="driver_role_title">Driver</string>
+    <string name="driver_role_description">Access your routes, schedules, and tasks seamlessly.</string>
+
+    <string name="admin_role_title">Admin</string>
+    <string name="admin_role_description">Manage vehicles, users, and schedules efficiently.</string>
+
+    <string name="employee_role_title">Employee</string>
+    <string name="employee_role_description">Request and track vehicles for official use with ease.</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <!-- Strings related to login -->
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome!"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+    <string-array name="bus_routes">
+        <item>Rawalpindi</item>
+        <item>Islamabad</item>
+        <item>Chakwal</item>
+        <item>Gujar Khan</item>
+        <item>Murree</item>
+    </string-array>
+
+    <string-array name="degrees">
+        <item>BS Computer Science</item>
+        <item>BS Software Engineering</item>
+        <item>BS Information Technology</item>
+        <item>BBA</item>
+        <item>BS Agriculture</item>
+    </string-array>
+
+    <string-array name="departments">
+        <item>Computer Science</item>
+        <item>Management Sciences</item>
+        <item>Agricultural Sciences</item>
+        <item>Environmental Sciences</item>
+        <item>Forestry and Wildlife</item>
+    </string-array>
+
+    <string-array name="semesters">
+        <item>1st</item>
+        <item>2nd</item>
+        <item>3rd</item>
+        <item>4th</item>
+        <item>5th</item>
+        <item>6th</item>
+        <item>7th</item>
+        <item>8th</item>
+    </string-array>
+
+    <string-array name="genders">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+    </string-array>
+
+    <style name="CustomSearchViewStyle">
+        <!-- Change the hint text color -->
+        <item name="android:textColorHint">@color/menu_background</item>
+    </style>
+
+    <style name="NavigationViewStyle" parent="Widget.Design.NavigationView">
+        <item name="itemTextColor">@color/white</item>
+        <item name="itemTextAppearance">@style/TextAppearance.NavigationViewItem</item>
+        <item name="android:divider">@drawable/linebar</item>
+        <item name="android:dividerHeight">1dp</item>
+    </style>
+
+    <string-array name="roles_array">
+        <item>Select Role</item>
+        <item>Student</item>
+        <item>Driver</item>
+        <item>Employee</item>
+        <item>Admin</item>
+    </string-array>
+
+    <style name="TextAppearance.NavigationViewItem" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/montserrat_medium</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <!-- Preference Titles -->
+    <string name="messages_header">Messages</string>
+    <string name="sync_header">Sync</string>
+
+    <!-- Messages Preferences -->
+    <string name="signature_title">Your signature</string>
+    <string name="reply_title">Default reply action</string>
+
+    <!-- Sync Preferences -->
+    <string name="sync_title">Sync email periodically</string>
+    <string name="attachment_title">Download incoming attachments</string>
+    <string name="attachment_summary_on">Automatically download attachments for incoming emails
+    </string>
+    <string name="attachment_summary_off">Only download attachments when manually requested</string>
+</resources>

@@ -1,0 +1,617 @@
+
+<androidx.constraintlayout.widget.ConstraintLayout
+
+    xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    xmlns:tools="http://schemas.android.com/tools"
+
+    android:layout_width="match_parent"
+
+    android:layout_height="match_parent"
+
+    android:background="#F5F5F5">
+
+
+
+    <!-- Top Navigation (Back Button & Illustration) -->
+
+    <LinearLayout
+
+        android:id="@+id/linearLayout"
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:layout_margin="5dp"
+
+        android:orientation="horizontal"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintTop_toTopOf="parent">
+
+
+
+        <ImageButton
+
+            android:id="@+id/back_btn"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:background="?attr/selectableItemBackground"
+
+            android:contentDescription="Back Button"
+
+            android:padding="10dp"
+
+            android:src="@drawable/ic_back" />
+
+
+
+        <ImageView
+
+            android:id="@+id/illustration"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="211dp"
+
+            android:layout_marginTop="40dp"
+
+            android:src="@drawable/role_selection" />
+
+
+
+
+
+    </LinearLayout>
+
+
+
+    <TextView
+
+        android:id="@+id/titleText"
+
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+
+        android:fontFamily="@font/montserrat_bold"
+
+        android:gravity="center"
+
+        android:text="Ready to Kickstart Your Journey?"
+
+        android:textColor="@color/menu_background"
+
+        android:textSize="20sp"
+
+        android:textStyle="bold"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintHorizontal_bias="0.448"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintTop_toBottomOf="@+id/linearLayout"
+
+        app:layout_constraintVertical_bias="0.0" />
+
+
+
+    <TextView
+
+        android:id="@+id/descriptionText"
+
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+
+        android:fontFamily="@font/montserrat_medium"
+
+        android:gravity="center"
+
+        android:text="Choose your role to unlock the features
+
+designed just for you."
+
+        android:textColor="@color/menu_background"
+
+        android:textSize="16sp"
+
+        android:layout_marginLeft="3sp"
+
+        android:layout_marginRight="5sp"
+
+        android:padding="2sp"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintHorizontal_bias="0.0"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintTop_toBottomOf="@id/titleText"
+
+        app:layout_constraintVertical_bias="0.0" />
+
+    <!-- Heading Text -->
+
+    <LinearLayout
+
+        android:id="@+id/rolegrid"
+
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintHorizontal_bias="0.448"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintTop_toBottomOf="@+id/descriptionText"
+
+        app:layout_constraintVertical_bias="0.0">
+
+        <!-- Your role card content here -->
+
+        <!-- Role Cards -->
+
+
+
+        <LinearLayout
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:orientation="horizontal">
+
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="160dp"
+
+                android:layout_height="140dp"
+
+                app:cardCornerRadius="12dp"
+
+                app:cardElevation="6dp"
+
+                android:layout_margin="10dp"
+
+                android:background="@drawable/role_selection_btn"
+
+                android:id="@+id/student">
+
+
+
+                <LinearLayout
+                    android:id="@+id/cardbackground"
+                    android:layout_width="match_parent"
+
+                    android:layout_height="match_parent"
+
+                    android:orientation="vertical"
+
+                    android:gravity="center"
+
+                    android:clipToOutline="true"
+
+
+                    android:padding="12dp">
+
+
+
+                    <ImageView
+
+                        android:id="@+id/roleIcon"
+
+                        android:layout_width="40dp"
+
+                        android:layout_height="40dp"
+
+                        android:src="@drawable/ic_student"/>
+
+
+
+                    <TextView
+
+                        android:id="@+id/roleTitle"
+
+                        android:layout_width="wrap_content"
+
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="8dp"
+
+                        android:fontFamily="@font/open_sans"
+
+                        android:text="Student"
+
+                        android:textColor="@color/menu_background"
+
+                        android:textSize="16sp"
+
+                        android:textStyle="bold" />
+
+
+
+                    <TextView
+
+                        android:id="@+id/roleDescription"
+
+                        android:layout_width="wrap_content"
+
+                        android:layout_height="28dp"
+
+                        android:fontFamily="@font/montserrat_medium"
+
+                        android:gravity="center"
+
+                        android:text="Track your bus routes and stay updated."
+
+                        android:textColor="@color/menu_background"
+
+                        android:textSize="12sp" />
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+
+
+
+
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="160dp"
+
+                android:layout_height="140dp"
+
+                app:cardCornerRadius="12dp"
+
+                app:cardElevation="6dp"
+
+                android:layout_margin="10dp"
+
+                android:background="@drawable/role_selection_btn"
+
+                android:id="@+id/drivercardView">
+
+
+
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+
+                    android:layout_height="match_parent"
+
+                    android:orientation="vertical"
+
+                    android:gravity="center"
+
+                    android:clipToOutline="true"
+
+
+                    android:padding="12dp">
+
+
+
+                    <ImageView
+
+                        android:id="@+id/driverroleIcon"
+
+                        android:layout_width="40dp"
+
+                        android:layout_height="40dp"
+
+                        android:src="@drawable/driver"/>
+
+
+
+                    <TextView
+
+                        android:id="@+id/driverroleTitle"
+
+                        android:layout_width="wrap_content"
+
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="8dp"
+
+                        android:fontFamily="@font/open_sans"
+
+                        android:text="Driver"
+
+                        android:textColor="@color/menu_background"
+
+                        android:textSize="16sp"
+
+                        android:textStyle="bold" />
+
+
+
+                    <TextView
+
+                        android:id="@+id/driverroleDescription"
+
+                        android:layout_width="wrap_content"
+
+                        android:layout_height="28dp"
+
+                        android:fontFamily="@font/montserrat_medium"
+
+                        android:gravity="center"
+
+                        android:text="Access your routes, schedules, and tasks seamlessly"
+
+                        android:textColor="@color/menu_background"
+
+                        android:textSize="12sp" />
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+
+
+        </LinearLayout>
+
+
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+
+            android:layout_height="153dp"
+
+            android:orientation="horizontal"
+
+            tools:layout_editor_absoluteX="27dp"
+
+            tools:layout_editor_absoluteY="328dp">
+
+
+
+            <androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+
+                android:layout_width="160dp"
+
+                android:layout_height="140dp"
+
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+
+                app:cardCornerRadius="12dp"
+
+                app:cardElevation="6dp"
+
+                android:layout_margin="10dp"
+
+                android:background="@drawable/role_selection_btn"
+
+                android:id="@+id/admincardView">
+
+
+
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+
+                    android:layout_height="match_parent"
+
+                    android:orientation="vertical"
+
+                    android:gravity="center"
+
+                    android:clipToOutline="true"
+
+                    android:padding="12dp">
+
+
+
+                    <ImageView
+
+                        android:id="@+id/adminroleIcon"
+
+                        android:layout_width="40dp"
+
+                        android:layout_height="40dp"
+
+                        android:src="@drawable/admin"/>
+
+
+
+                    <TextView
+
+                        android:id="@+id/adminroleTitle"
+
+                        android:layout_width="wrap_content"
+
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="8dp"
+
+                        android:fontFamily="@font/open_sans"
+
+                        android:text="Admin"
+
+                        android:textColor="@color/menu_background"
+
+                        android:textSize="16sp"
+
+                        android:textStyle="bold" />
+
+
+
+                    <TextView
+
+                        android:id="@+id/AdminroleDescription"
+
+                        android:layout_width="wrap_content"
+
+                        android:layout_height="28dp"
+
+                        android:fontFamily="@font/montserrat_medium"
+
+                        android:gravity="center"
+
+                        android:text="Manage vehicles, users, and schedules efficiently."
+
+                        android:textColor="@color/menu_background"
+
+                        android:textSize="12sp" />
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+
+
+            <androidx.cardview.widget.CardView
+
+                android:layout_width="160dp"
+
+                android:layout_height="140dp"
+
+                app:cardCornerRadius="12dp"
+
+                app:cardElevation="6dp"
+
+                android:layout_margin="10dp"
+
+                android:background="@drawable/role_selection_btn"
+
+                android:id="@+id/staffcardView">
+
+
+
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+
+                    android:layout_height="match_parent"
+
+                    android:orientation="vertical"
+
+                    android:gravity="center"
+
+                    android:clipToOutline="true"
+
+
+                    android:padding="12dp">
+
+
+
+                    <ImageView
+
+                        android:id="@+id/staffroleIcon"
+
+                        android:layout_width="40dp"
+
+                        android:layout_height="40dp"
+
+                        android:src="@drawable/staff"/>
+
+
+
+                    <TextView
+
+                        android:id="@+id/staffroleTitle"
+
+                        android:layout_width="wrap_content"
+
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="8dp"
+
+                        android:fontFamily="@font/open_sans"
+
+                        android:text="Employee"
+
+                        android:textColor="@color/menu_background"
+
+                        android:textSize="16sp"
+
+                        android:textStyle="bold" />
+
+
+
+                    <TextView
+
+                        android:id="@+id/staffroleDescription"
+
+                        android:layout_width="wrap_content"
+
+                        android:layout_height="28dp"
+
+                        android:fontFamily="@font/montserrat_medium"
+
+                        android:gravity="center"
+
+                        android:text="Request and track vehicles for official use with ease."
+
+                        android:textColor="@color/menu_background"
+
+                        android:textSize="12sp" />
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+
+
+        </LinearLayout>
+
+
+
+        <!-- Subtitle Text -->
+
+
+
+    </LinearLayout>
+
+    <!-- Next Button -->
+
+    <Button
+
+        android:id="@+id/nextButton"
+
+        android:layout_width="150dp"
+
+        android:layout_height="50dp"
+
+        android:text="Next"
+
+        android:textColor="@android:color/white"
+
+        android:backgroundTint="@color/menu_background"
+
+        android:textSize="18sp"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        android:layout_marginBottom="30dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

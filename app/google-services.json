@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1033992029192",
+    "project_id": "unigo-caaac",
+    "storage_bucket": "unigo-caaac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1033992029192:android:ff0058a7f4f046d609bdbd",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbeZTtf4Wqs-1W5glEE_9OERgBUoVsEwU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
